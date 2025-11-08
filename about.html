@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Sarkar Photowala</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .about-section {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+        
+        .about-content {
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .about-content.reverse {
+            flex-direction: row-reverse;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-text h2 {
+            color: #0D1B2A;
+            margin-bottom: 1.5rem;
+        }
+        
+        .about-text p {
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            color: #555;
+        }
+        
+        .specializations {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        
+        .specialization {
+            background: #E0E1DD;
+            color: #0D1B2A;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .team-section h2 {
+            margin-bottom: 2rem;
+            color: #0D1B2A;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .team-member {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .team-member:hover {
+            transform: translateY(-10px);
+        }
+        
+        .team-member img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        
+        .team-member-info {
+            padding: 1.5rem;
+        }
+        
+        .team-member h3 {
+            color: #0D1B2A;
+            margin-bottom: 0.5rem;
+        }
+        
+        .team-member p {
+            color: #778DA9;
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        
+        .member-social {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .member-social a {
+            color: #0D1B2A;
+            transition: color 0.3s;
+        }
+        
+        .member-social a:hover {
+            color: #778DA9;
+        }
+        
+        .equipment-section {
+            margin-top: 3rem;
+        }
+        
+        .equipment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .equipment-item {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .equipment-icon {
+            font-size: 2rem;
+            color: #0D1B2A;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+      <div class="logo">Sarkar <span>Photo-Film Wala</span></div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="book.html">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="sidebar">
+        <div class="sidebar-contact">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Sarkar Photowala, Opp Vijay Dresses, Kacheri road, Jalna</p>
+            <p><i class="fas fa-phone"></i> <a href="tel:+917776881878">+917776881878</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto: shindesarkar1543@gmail.com">shindesarkar1543@gmail.com</a></p>
+            
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/sarkar_photowala?utm_source=ig_web_button_share_sheet&igsh=MWhnMGs2bnF5NWY5MQ=="><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@sarkarphotofilm?si=Kf_lblwBYZ8TMVwb"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <h1 class="page-title">About Sarkar Photowala</h1>
+        
+        <section class="about-section">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/about founder.jpg" alt="Our Studio">
+                </div>
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>Founded in 2015 by Prabhanjan Shinde, Sarkar Photowala has grown from a small photography studio to a premier media production company specializing in photography, cinematography, and drone videography. What began as a passion for capturing beautiful moments has evolved into a full-service visual media company serving clients across India.</p>
+                    <p>We take pride in our ability to blend traditional photography techniques with cutting-edge technology, including our state-of-the-art drone equipment that provides breathtaking aerial perspectives for weddings and events.</p>
+                    
+                    <div class="specializations">
+                        <span class="specialization">Wedding Photography</span>
+                        <span class="specialization">Cinematography</span>
+                        <span class="specialization">Pre-Wedding Shoots</span>
+                        <span class="specialization">Maternity Photography</span>
+                        <span class="specialization">Drone Videography</span>
+                                            </div>
+                </div>
+            </div>
+            
+            <div class="about-content reverse">
+                <div class="about-text">
+                    <h2>Our Approach</h2>
+                    <p>At Sarkar Photowala, we believe every event tells a unique story. Our approach combines technical expertise with artistic vision to create images and films that are both beautiful and authentic. We specialize in:</p>
+                    <p><strong>Cinematic Storytelling:</strong> Our videography team creates films that capture the emotion and energy of your special day, from the grand aerial drone shots to the intimate close-ups.</p>
+                    <p><strong>Comprehensive Coverage:</strong> From pre-wedding shoots to post-wedding sessions, we offer complete packages that document your entire journey.</p>
+                    <p><strong>Technical Excellence:</strong> We invest in the best equipment, including high-end cameras, lighting, and drone technology to ensure superior quality.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/services.jpg" alt="Our Team Working">
+                </div>
+            </div>
+            
+            
+            <section class="equipment-section">
+                <h2>Our Equipment</h2>
+                <p>We use only professional-grade equipment to ensure the highest quality results:</p>
+                
+                <div class="equipment-grid">
+                    <div class="equipment-item">
+                        <div class="equipment-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h4>Canon EOS R5</h4>
+                        <p>45MP Mirrorless</p>
+                    </div>
+                    
+                    <div class="equipment-item">
+                        <div class="equipment-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h4>Sony A7S III</h4>
+                        <p>4K Cinema Camera</p>
+                    </div>
+                    
+                    <div class="equipment-item">
+                        <div class="equipment-icon">
+                            <i class="fas fa-drone-alt"></i>
+                        </div>
+                        <h4>DJI Mavic 3 Cine</h4>
+                        <p>6K Drone</p>
+                    </div>
+                    
+                    <div class="equipment-item">
+                        <div class="equipment-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4>Profoto Lighting</h4>
+                        <p>Studio & Portable</p>
+                    </div>
+                    
+                    <div class="equipment-item">
+                        <div class="equipment-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h4>Editing Suite</h4>
+                        <p>Adobe Creative Cloud</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Sarkar Photowala. All rights reserved. | Designed by Prabhanjan Shinde</p>
+    </footer>
+</body>
+</html>

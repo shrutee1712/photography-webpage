@@ -1,0 +1,187 @@
+/* Common Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+/* ===== Header ===== */
+header {
+    margin-bottom: 200px;	
+    background-color: #0D1B2A;
+    color: white;
+    padding: 1rem 2rem;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+header .logo {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #E63946;   /* main accent color */
+    letter-spacing: 2px;
+}
+
+header .logo span {
+    color: #778DA9;   /* secondary color (already in theme) */
+}
+
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;  /* center links */
+    gap: 1.5rem;              /* spacing between links */
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #778DA9;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    background-color: #0D1B2A;
+    color: white;
+    width: 250px;
+    padding: 2rem 1rem;
+    position: fixed;
+    height: 100%;
+    top: 70px;
+}
+
+.sidebar-contact {
+    margin-top: 2rem;
+}
+
+.sidebar-contact h3 {
+    margin-bottom: 1rem;
+    color: #778DA9;
+}
+
+.sidebar-contact p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.sidebar-contact a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.sidebar-contact a:hover {
+    color: #778DA9;
+}
+
+
+.social-links {
+    margin-top: 1.5rem;
+}
+
+.social-links a {
+    color: white;
+    margin-right: 1rem;
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #778DA9;
+}
+
+/* Main Content Styles */
+
+.main-content {
+    margin-left: 250px;
+    margin-top: 70px;
+    padding: 2rem;
+    width: calc(100% - 250px);
+}
+
+/* Footer Styles */
+
+footer {
+    background-color: #0D1B2A;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Common Page Styles */
+
+.page-title {
+    color: #0D1B2A;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 4px solid #778DA9;
+}
+
+.service-content p {
+    text-align: justify;
+    line-height: 1;   /* improves readability */
+}
+/* Make hero image bigger */
+.hero-image {
+    height: 80vh; /* was 60vh, now taller */
+    overflow: hidden;
+    position: relative;
+}
+
+/* Add gap between header and hero section */
+.hero {
+    margin-top: 2rem; /* creates space below header */
+}
+
+
+/* Responsive Styles */
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 210px;
+    }
+    
+    .main-content {
+        margin-left: 200px;
+        width: calc(100% - 200px);
+    }
+}
+
+@media (max-width: 576px) {
+    body {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        position: static;
+        height: auto;
+    }
+    
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+}

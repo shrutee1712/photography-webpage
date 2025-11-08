@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarkar Photowala - Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .services-tabs {
+            display: flex;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .tab-btn {
+            padding: 0.8rem 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #555;
+            position: relative;
+        }
+        
+        .tab-btn.active {
+            color: #0D1B2A;
+        }
+        
+        .tab-btn.active::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #0D1B2A;
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .service-category {
+            margin-bottom: 3rem;
+        }
+        
+        .service-category h3 {
+            color: #0D1B2A;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #778DA9;
+        }
+        
+        .service-item {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .service-info h4 {
+            color: #0D1B2A;
+            margin-bottom: 0.5rem;
+        }
+        
+        .service-info p {
+            color: #555;
+            font-size: 0.9rem;
+        }
+        
+        .service-price {
+            font-weight: bold;
+            color: #0D1B2A;
+            font-size: 1.2rem;
+            white-space: nowrap;
+            margin-left: 1rem;
+        }
+        
+        .service-features {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+        }
+        
+        .feature-badge {
+            background: #E0E1DD;
+            color: #0D1B2A;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+       <div class="logo">Sarkar <span>Photo-Film Wala</span></div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="book.html">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="sidebar">
+        <div class="sidebar-contact">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Sarkar Photowala, Opp Vijay Dresses, Kacheri road, Jalna</p>
+            <p><i class="fas fa-phone"></i> <a href="tel:+917776881878">+917776881878</a></p>
+            <p><i class="fas fa-envelope"></i><a href="mailto: shindesarkar1543@gmail.com">shindesarkar1543@gmail.com</a></p>
+            
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/sarkar_photowala?utm_source=ig_web_button_share_sheet&igsh=MWhnMGs2bnF5NWY5MQ=="><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@sarkarphotofilm?si=Kf_lblwBYZ8TMVwb"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <h1 class="page-title">Our Services</h1>
+        
+        <div class="services-tabs">
+            <button class="tab-btn active" data-tab="photography">Photography</button>
+            <button class="tab-btn" data-tab="cinematography">Cinematography</button>
+            <button class="tab-btn" data-tab="drone">Drone Services</button>
+            <button class="tab-btn" data-tab="packages">Packages</button>
+        </div>
+        
+        <div id="photography" class="tab-content active">
+            <div class="service-category">
+                <h3>Wedding Services</h3>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Pre-Wedding Shoot</h4>
+                        <p>Romantic couple photoshoot before your wedding at location of your choice</p>
+                        <div class="service-features">
+                            <span class="feature-badge">3-4 Hours Session</span>
+                            <span class="feature-badge">50+ Edited Photos</span>
+                            <span class="feature-badge">2 Outfits</span>
+                        </div>
+                    
+                    </div>
+
+                    <div class="service-price">₹15,000</div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Wedding Day Photography</h4>
+                        <p>Full coverage of your wedding ceremony and rituals</p>
+                        <div class="service-features">
+                            <span class="feature-badge">Full Day Coverage</span>
+                            <span class="feature-badge">300+ Edited Photos</span>
+                            <span class="feature-badge">Online Gallery</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹30,000</div>
+                </div>
+		</div>
+                
+                
+            <div class="service-category">
+                <h3>Portrait Services</h3>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Maternity Shoot</h4>
+                        <p>Beautiful pregnancy portraits to cherish this special time</p>
+                        <div class="service-features">
+                            <span class="feature-badge">2-3 Hours Session</span>
+                            <span class="feature-badge">30+ Edited Photos</span>
+                            <span class="feature-badge">Indoor/Outdoor</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹8,000</div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Newborn Photography</h4>
+                        <p>Gentle baby photography session with all props provided</p>
+                        <div class="service-features">
+                            <span class="feature-badge">2 Hours Session</span>
+                            <span class="feature-badge">25+ Edited Photos</span>
+                            <span class="feature-badge">Props Included</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹7,000</div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="cinematography" class="tab-content">
+            <div class="service-category">
+                <h3>Wedding Cinematography</h3>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Pre-Wedding Video</h4>
+                        <p>Cinematic love story video with professional editing</p>
+                        <div class="service-features">
+                            <span class="feature-badge">3-4 Hours Shoot</span>
+                            <span class="feature-badge">3-5 Minute Video</span>
+                            <span class="feature-badge">Music & Effects</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹25,000</div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Wedding Highlights Film</h4>
+                        <p>Beautifully edited wedding day highlights video</p>
+                        <div class="service-features">
+                            <span class="feature-badge">Full Day Coverage</span>
+                            <span class="feature-badge">8-10 Minute Video</span>
+                            <span class="feature-badge">4K Resolution</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹50,000</div>
+                </div>
+            </div>
+            
+            <div class="service-category">
+                <h3>Event Videography</h3>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Corporate Event Coverage</h4>
+                        <p>Professional video documentation of your corporate event</p>
+                        <div class="service-features">
+                            <span class="feature-badge">Multi-camera Setup</span>
+                            <span class="feature-badge">Edited Highlights</span>
+                            <span class="feature-badge">Full HD/4K</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹20,000/day</div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="drone" class="tab-content">
+            <div class="service-category">
+                <h3>Aerial Photography & Videography</h3>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Drone Wedding Coverage</h4>
+                        <p>Breathtaking aerial views of your wedding venue and ceremonies</p>
+                        <div class="service-features">
+                            <span class="feature-badge">4K Aerial Footage</span>
+                            <span class="feature-badge">30-45 Minutes Flight</span>
+                            <span class="feature-badge">Edited Highlights</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹15,000</div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Property Aerial Shoot</h4>
+                        <p>Professional aerial photography for real estate or properties</p>
+                        <div class="service-features">
+                            <span class="feature-badge">High Resolution Photos</span>
+                            <span class="feature-badge">Panoramic Shots</span>
+                            <span class="feature-badge">2 Hours Session</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹12,000</div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="packages" class="tab-content">
+            <div class="service-category">
+                <h3>Popular Packages</h3>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Complete Wedding Package</h4>
+                        <p>Everything you need for perfect wedding memories</p>
+                        <div class="service-features">
+                            <span class="feature-badge">Pre-Wedding Shoot</span>
+                            <span class="feature-badge">Wedding Day Photography</span>
+                            <span class="feature-badge">Wedding Cinematography</span>
+                            <span class="feature-badge">Drone Coverage</span>
+                            <span class="feature-badge">Post-Wedding Shoot</span>
+                            <span class="feature-badge">All Digital Files</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹1,00,000</div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-info">
+                        <h4>Maternity + Newborn Package</h4>
+                        <p>Capture the journey from pregnancy to newborn</p>
+                        <div class="service-features">
+                            <span class="feature-badge">Maternity Shoot</span>
+                            <span class="feature-badge">Newborn Session</span>
+                            <span class="feature-badge">50+ Edited Photos</span>
+                            <span class="feature-badge">5 Printed Photos</span>
+                        </div>
+                    </div>
+                    <div class="service-price">₹12,000</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Sarkar Photowala. All rights reserved. | Designed by Prabhanjan Shinde</p>
+    </footer>
+
+    <script>
+        // Tab functionality
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+        
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons and contents
+                tabBtns.forEach(btn => btn.classList.remove('active'));
+                tabContents.forEach(content => content.classList.remove('active'));
+                
+                // Add active class to clicked button and corresponding content
+                btn.classList.add('active');
+                const tabId = btn.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Shoot - Sarkar Photowala</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .booking-container {
+            display: flex;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+        
+        .booking-form {
+            flex: 1;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .booking-info {
+            flex: 1;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: #0D1B2A;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            height: 120px;
+        }
+        
+        .form-row {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .form-row .form-group {
+            flex: 1;
+        }
+        
+        .service-category {
+            margin-bottom: 1.5rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1rem;
+        }
+        
+        .service-category h4 {
+            margin-bottom: 1rem;
+            color: #0D1B2A;
+            display: flex;
+            align-items: center;
+        }
+        
+        .service-category h4 i {
+            margin-right: 0.5rem;
+            color: #778DA9;
+        }
+        
+        .service-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        
+        .service-option {
+            display: flex;
+            align-items: center;
+        }
+        
+        .service-option input {
+            margin-right: 0.5rem;
+        }
+        
+        .submit-button {
+            background: #0D1B2A;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s;
+            width: 100%;
+            margin-top: 1rem;
+            font-weight: 500;
+        }
+        
+        .submit-button:hover {
+            background: #1B263B;
+        }
+        
+        .booking-info-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .booking-info-box h3 {
+            color: #0D1B2A;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .booking-info-box h3 i {
+            margin-right: 0.5rem;
+            color: #778DA9;
+        }
+        
+        .booking-info-box p {
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+        
+        .process-steps {
+            margin-top: 2rem;
+        }
+        
+        .process-step {
+            display: flex;
+            margin-bottom: 1.5rem;
+        }
+        
+        .step-number {
+            background: #0D1B2A;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+        
+        .step-content h4 {
+            color: #0D1B2A;
+            margin-bottom: 0.5rem;
+        }
+        
+        .testimonials {
+            margin-top: 2rem;
+        }
+        
+        .testimonial {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+        
+        .testimonial:before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 3rem;
+            color: rgba(119, 141, 169, 0.2);
+            font-family: serif;
+            line-height: 1;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            color: #555;
+            padding-left: 1.5rem;
+        }
+        
+        .testimonial-author {
+            font-weight: bold;
+            color: #0D1B2A;
+            text-align: right;
+        }
+        
+        @media (max-width: 768px) {
+            .booking-container {
+                flex-direction: column;
+            }
+            
+            .service-options {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+       <div class="logo">Sarkar <span>Photo-Film Wala</span></div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="book.html">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="sidebar">
+        <div class="sidebar-contact">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Sarkar Photowala, Opp Vijay Dresses, Kacheri road, Jalna</p>
+            <p><i class="fas fa-phone"></i> <a href="tel:+917776881878">+917776881878</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto: shindesarkar1543@gmail.com">shindesarkar1543@gmail.com</a></p>
+            
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/sarkar_photowala?utm_source=ig_web_button_share_sheet&igsh=MWhnMGs2bnF5NWY5MQ=="><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@sarkarphotofilm?si=Kf_lblwBYZ8TMVwb"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <h1 class="page-title">Book Your Session</h1>
+        
+        <div class="booking-container">
+            <div id="form-container"></div>
+            <div class="booking-info">
+                <div class="booking-info-box">
+                    <h3><i class="fas fa-calendar-check"></i> Booking Process</h3>
+                    
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Submit Your Request</h4>
+                                <p>Fill out the booking form with your event details and service preferences.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="process-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Consultation</h4>
+                                <p>We'll contact you within 24 hours to discuss your requirements, suggest packages, and confirm availability.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="process-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Confirm Booking</h4>
+                                <p>Secure your date with a 25% deposit and receive your booking confirmation.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="process-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Pre-Event Planning</h4>
+                                <p>We'll work with you to create a detailed shot list and plan for your event or shoot.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="booking-info-box">
+                    <h3><i class="fas fa-info-circle"></i> What to Expect</h3>
+                    <p><strong>For Photography:</strong> High-resolution edited images delivered in digital format within 2-4 weeks of your event.</p>
+                    <p><strong>For Cinematography:</strong> Professionally edited video highlights (5-10 minutes) delivered within 4-6 weeks, plus full ceremony footage if requested.</p>
+                    <p><strong>For Drone Services:</strong> Breathtaking aerial perspectives delivered with your photo or video package.</p>
+                    <p><strong>For Pre Wedding Shoots:</strong> 3-4 hour sessions at location of your choice with multiple outfit changes.</p>
+                </div>
+                
+                <div class="testimonials">
+                    <h3>What Our Clients Say</h3>
+                    
+                    <div class="testimonial">
+                        <p class="testimonial-text">Sarkar Photowala captured our wedding day perfectly! The combination of traditional photography and drone footage gave us such unique perspectives of our special day. The team was professional and made us feel completely at ease.</p>
+                        <p class="testimonial-author">- Priya & Raj, Wedding Clients</p>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <p class="testimonial-text">Our pre-wedding shoot was an amazing experience. They suggested beautiful locations and made us feel comfortable in front of the camera. The photos and video highlights were beyond our expectations!</p>
+                        <p class="testimonial-author">- Ananya & Rohan</p>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <p class="testimonial-text">The maternity photoshoot was such a special experience. The photographer made me feel beautiful and captured this precious time in our lives perfectly. We'll cherish these photos forever.</p>
+                        <p class="testimonial-author">- Neha Sharma</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+	<script src="booking.js"></script>
+    <footer>
+        <p>&copy; 2023 Sarkar Photowala. All rights reserved. | Designed by Prabhanjan Shinde</p>
+    </footer>
+</body>
+</html>
